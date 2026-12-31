@@ -1,0 +1,4 @@
+# the scanned books: large, kept out of git on purpose (README.md has a link for each)
+*.pdf
+
+.DS_Store
