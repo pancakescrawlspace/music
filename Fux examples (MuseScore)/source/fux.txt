@@ -1,0 +1,1080 @@
+# Musical examples from Johann Joseph Fux, "The Study of Counterpoint"
+# (Gradus ad Parnassum), translated and edited by Alfred Mann.
+#
+# This is the source of the MuseScore files: change it and run  python3 make.py
+#
+# [figure] p.PAGE METER     METER: cut, 3/2, or free (no time signature printed)
+# @STAFF.BAR text           a word printed above the music
+# ! text                    a remark on the transcription
+# CLEF NAME: music          CLEF: G, G8 (sounds an octave lower), F;  NAME: c.f. cpt. or -
+# + : music                 another voice on the staff above it
+#
+# Music: pitch, octave (c4 = middle C), length: b breve, w whole, h half, q quarter, e eighth.
+#   c#4h  bb3q  c4w.  (dotted)   c4+e4w (chord)   g4h~ (tied to the next note)
+#   rh (rest)   sw (nothing printed)   bb3*q (accidental printed above the staff: the editor's)
+#   | barline   || double barline
+# Every accidental is written out: c#4 is always c sharp, c4 always c natural.
+
+[1] p.21 free
+@1.1 Direct Motion
+G -: c4+e4w d4+f4w e4+g4w || e4+g4w d4+f4w c4+e4w || c4+e4w f4+a4w || e4+g4w b3+d4w
+
+[2] p.21 free
+@1.1 Contrary Motion
+G -: c4+e4w bb3+f4w || a3+e4w b3+d4w || c4+e4w b3+g4w || a3+a4w c4+e4w
+
+[3] p.22 free
+@1.1 Oblique Motion
+! Missing in the scan (it skips from page 21 to 26-27); taken from a photo of the printed book.
+G -: e4h f4h g4w || g4q f4q e4q d4q c4w || b3h d4h g4w || g4b
++ : c4b || c4b || g3b || c4h e4h b3w
+
+[4] p.27 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+
+[5] p.29 cut
+G cpt.: a4w | a4w | g4w | a4w | b4w | c5w | c5w | b4w | d5w | c#5w | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+
+[6] p.31 cut
+@1.1 as Joseph wrote it
+@1.12 as corrected
+@2.1 x
+@2.2 x
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b || d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 cpt.: g3w | d4w | a3w | f3w | e3w | d3w | f3w | c4w | d4w | c#4w | d4b || d3w | d3w | a3w | f3w | e3w | d3w | f3w | c4w | d4w | c#4w | d4b
+
+[7] p.32 free
+@1.2 Resolution
+G -: f4w e4w || f4w e4w
+G -: d4w a3w || d4h c4q bb3q a3w
+
+[8] p.33 free
+G -: d5w g4w | d5q c5q b4q a4q g4w || c5w d5w | c5w d5w
+G -: d4w c4w | d4w c4w || c4w g4w | c4q d4q e4q f4q g4w
+
+[9] p.33 free
+G -: b3+f4w
+
+[10] p.34 free
+G -: bb3+f4w || b3+f#4w
+
+[11] p.34 cut
+G cpt.: b4w | c5w | f4w | g4w | a4w | c5w | b4w | e5w | d5w | e5b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+
+[12] p.35 cut
+@1.1 as Joseph wrote it
+@1.11 as corrected
+@2.7 x
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b || e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 cpt.: e3w | a3w | d3w | e3w | f3w | f3w | b3w | c4w | d4w | e4b || e3w | a3w | d3w | e3w | f3w | f3w | c4w | c4w | d4w | e4b
+
+[13] p.36 cut
+! The small 8 under the lower clef is missing in print; the interval numbers show that this voice sounds an octave lower.
+G cpt.: f4w | e4w | c4w | f4w | f4w | g4w | a4w | g4w | c4w | f4w | e4w | f4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+
+[14] p.36 cut
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+F cpt.: f3w | e3w | f3w | a3w | bb3w | g3w | a3w | e3w | f3w | d3w | e3w | f3b
+
+[15] p.37 cut
+@1.1 as Joseph wrote it
+@1.10 x
+@1.11 x
+@1.15 as corrected
+G cpt.: g4w | e4w | d4w | g4w | g4w | g4w | a4w | b4w | g4w | e5w | d5w | g4w | f#4w | g4b || g4w | e4w | d4w | g4w | g4w | g4w | a4w | b4w | g4w | c5w | a4w | g4w | f#4w | g4b
+G c.f.: g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b || g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b
+
+[16] p.37 free
+G -: e4+c5w d4+d5w
+
+[17] p.38 free
+G -: c4+e5w d4+d5w
+
+[18] p.38 free
+G -: e4w d4w
++ : c4w d4w
+
+[19] p.38 free
+@1.1 bad
+@1.2 bad
+G -: g4w d4w || g4w c4w
+F -: c3w d3w || b2w c3w
+
+[20] p.39 free
+@1.1 bad
+@1.2 bad
+G -: g4w c4w || g4w d4w
+G -: b3w c4w || c4w d4w
+
+[21] p.39 cut
+G c.f.: g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b
+G8 cpt.: g3w | a3w | g3w | e3w | e3w | c3w | g3w | b3w | c4w | a3w | f#3w | g3w | f#3w | g3b
+
+[22] p.40 cut
+G cpt.: a4w | e4w | g4w | f4w | e4w | c5w | a4w | b4w | b4w | a4w | g#4w | a4b
+G c.f.: a3w | c4w | b3w | d4w | c4w | e4w | f4w | e4w | d4w | c4w | b3w | a3b
+
+[23] p.40 cut
+G c.f.: a3w | c4w | b3w | d4w | c4w | e4w | f4w | e4w | d4w | c4w | b3w | a3b
+G8 cpt.: a3w | a3w | g3w | f3w | e3w | e3w | d3w | c3w | g3w | a3w | g#3w | a3b
+
+[24] p.41 free
+@1.2 Diminution
+@1.4 Diminution
+G -: g4w e4w || g4h f4h e4w || e4w c4w || e4w c4w || f4h e4h d4w
++ : c4b || c4b || c4w a3w || c4h b3h a3w || f3w g3w
+
+[25] p.42 free
+G -: b4h c#5h d5b || e4w d4b
+G -: e4w d4b || a3h c#4h d4b
+
+[26] p.42 cut
+G cpt.: a4h d5h | a4h b4h | c5h g4h | a4h d5h | b4h g4h | a4h b4h | c5h a4h | d5h b4h | c5h a4h | b4h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+
+[27] p.43 free
+G -: d5h b4h | c5h a4h | b4w
+G -: g4w | f4w | e4w
+
+[28] p.43 free
+G -: d5w | c5w | b4w
+G -: g4w | f4w | e4w
+
+[29] p.43 free
+G -: e5h c5h | d5h b4h | c5w | e5w | d5w | c5w
+G -: e4w | d4w | c4w | e4w | d4w | c4w
+
+[30] p.44 free
+G -: e5h b4h | d5h a4h | c5w
+G -: e4w | d4w | c4w
+
+[31] p.44 free
+G -: c5w | a4w
+G -: e4w | d4w
+
+[32] p.44 free
+G -: c5h g4h | a4w
+G -: e4w | d4w
+
+[33] p.45 cut
+G cpt.: a4h d5h | a4h b4h | c5h g4h | a4h d5h | b4h c5h | d5h a4h | c5h d5h | e5h b4h | d5h a4h | b4h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+
+[34] p.45 free
+G -: e4w sb || e4h c5h | b4h a4h | g4w || e4w sb || e4h e5h | d5h c5h | b4w
+G -: c4w d4w e4w || c4w | d4w | e4w || c4w f4w g4w || c4w | f4w | g4w
+
+[35] p.45 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 cpt.: rh d3h | d4h a3h | c4h a3h | b3h a3h | g3h b3h | d4h e4h | f4h c4h | e4h b3h | d4h d3h | a3h c#4h | d4b
+
+[36] p.46 cut
+G cpt.: rh b4h | c5h b4h | a4h b4h | c5h g4h | a4h b4h | c5h a4h | b4h d5h | e5h d5h | c5h d5h | e5b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+
+[37] p.46 cut
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 cpt.: rh e3h | a3h g3h | f3h d3h | e3h c3h | f3h c4h | f4h d4h | e4h d4h | c4h b3h | a3h d4h | e4b
+
+[38] p.46 cut
+G cpt.: rh f4h | e4h d4h | c4h bb3h | a3h g3h | f3h a3h | c4h bb3h | a3h a4h | g4h e4h | f4h g4h | a4h f4h | d4h e4h | f4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+
+[39] p.47 cut
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+F cpt.: rh f3h | e3h c3h | f3h e3h | d3h c3h | bb2h bb3h | g3h c4h | a3h f3h | e3h c3h | f3h f2h | a2h d3h | c3h e3h | f3b
+
+[40] p.47 cut
+G cpt.: rh g4h | e4h f4h | g4h a4h | b4h a4h | g4h c5h | b4h c5h | d5h c5h | b4h a4h | g4h f4h | e4h c5h | b4h a4h | g4h d4h | e4h f#4h | g4b
+G c.f.: g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b
+
+[41] p.47 cut
+G c.f.: g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b
+G8 cpt.: rh g3h | e3h f3h | g3h f3h | e3h d3h | c3h e3h | c3h c4h | b3h a3h | g3h b3h | c4h b3h | a3h g3h | f#3h d3h | g3h b2h | d3h f#3h | g3b
+
+[42] p.47 cut
+G cpt.: rh a4h | e4h f4h | g4h d4h | e4h e5h | c5h b4h | a4h f4h | g4h b4h | d5h a4h | c5h e4h | f#4h g#4h | a4b
+G c.f.: a3w | c4w | b3w | c4w | e4w | f4w | e4w | d4w | c4w | b3w | a3b
+
+[43] p.47 cut
+G c.f.: a3w | c4w | b3w | d4w | c4w | e4w | f4w | e4w | d4w | c4w | b3w | a3b
+F cpt.: rh a2h | a3h e3h | g3h e3h | d3h f3h | a3h b3h | c4h c3h | d3h a2h | c3h e3h | f3h g3h | a3h a2h | e3h g#3h | a3b
+
+[44] p.48 cut
+G cpt.: rh g4h | c5h b4h | a4h d5h | b4h a4h | g4h b4h | c5h d5h | e5h d5h | c5h b4h | a4h b4h | c5h g4h | a4h b4h | c5b
+G c.f.: c4w | e4w | f4w | g4w | e4w | a4w | g4w | e4w | f4w | e4w | d4w | c4b
+
+[45] p.48 cut
+G c.f.: c4w | e4w | f4w | g4w | e4w | a4w | g4w | e4w | f4w | e4w | d4w | c4b
+G8 cpt.: rh c3h | c4h b3h | a3h d4h | b3h g3h | c4h b3h | a3h c4h | e4h d4h | c4h a3h | d4h a3h | c4h c3h | g3h b3h | c4b
+
+[46] p.49 3/2
+G8 -: b3h a3h g3h | d4h c4h b3h | c4w. | c4w.
+F -: g3w. | g3w. | e3h d3h c3h | f3h g3h a3h
+
+[47] p.50 free
+G -: a4q g4q f4q e4q | d4w || d4q e4q f4q g4q | a4w || f4w | e4w
+G8 -: d3w | bb3w || d3w | f3w || d3q e3q f3q g3q | a3w
+
+[48] p.50 free
+G8 -: e4q d4q c4q b3q | c4w || b3q d4q c4q b3q | e4w || b3q g3q a3q b3q | g3w
+F -: g3w | f3q e3q d3q c3q || g3w | e3q g3q f3q e3q || g3w | e3q c3q d3q e3q
+
+[49] p.51 free
+G8 -: e4q d4q b3h | c4w | b3q d4q b3h | e4w | b3q g3q b3h | g3w
+F -: g3w | f3q e3q c3h | g3w | e3q g3q e3h | g3w | e3q c3q e3h
+
+[50] p.51 free
+G -: d5q c5q a4q b4q | c5w | c5w | b4w
+G -: d4w | c4w | a4q g4q e4q f#4q | g4w
+
+[51] p.52 free
+G -: d5q b4q a4q b4q | c5w | c5w | b4w
+G -: d4w | c4w | a4q f4q e4q f#4q | g4w
+
+[52] p.52 free
+G -: d5q c5e b4e a4q b4q | c5w | c5w | b4w
+G -: d4w | c4w | a4q g4e f4e e4q f#4q | g4w
+
+[53] p.52 free
+G -: g4q a4q b4q c#5q | d5w | e5q d5q b4q c#5q | d5w
+G -: e4w | d4w | e4w | d4w
+
+[54] p.53 free
+G -: e4w | d4w
+G -: c#4q a3q b3q c#4q | d4w
+
+[55] p.53 cut
+G cpt.: d4q e4q f4q g4q | a4q b4q c5q d5q | e5q d5q b4q c5q | d5q c5q bb4q a4q | bb4q c5q d5q e5q | f5q f4q a4q b4q | c5q a4q bb4q c5q | bb4q a4q g4q bb4q | a4q d4q e4q f4q | g4q a4q b4q c#5q | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+
+[56] p.53 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 cpt.: d3q e3q f3q g3q | a3q d3q a3q b3q | c4q b3q g3q a3q | b3q a3q g3q f3q | e3q e4q b3q c4q | d4q a3q d3q e3q | f3q g3q a3q b3q | c4q d4q e4q c4q | d4q a3q d3q d4q | c#4q a3q b3q c#4q | d4b
+
+[57] p.53 cut
+G cpt.: b4q g4q a4q b4q | c5q b4q a4q g4q | f4q g4q a4q b4q | c5q e4q f4q g4q | a4q c5q e5q d5q | c5q b4q a4q c5q | b4q d5q b4q a4q | g4q b4q c5q b4q | a4q b4q c5q d5q | e5b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+
+[58] p.54 cut
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 cpt.: e3q f3q g3q e3q | a3q g3q f3q e3q | d3q e3q f3q g3q | a3q e3q a3q g3q | f3q e3q d3q e3q | f3q g3q a3q b3q | c4q d4q e4q d4q | c4q c3q c4q b3q | a3q d4q a3q d4q | e4b
+
+[59] p.54 cut
+G cpt.: f4q e4q d4q c4q | b3q d4q g4q f4q | e4q d4q c4q bb3q | a3q c4q d4q e4q | f4q d4q e4q f4q | g4q e4q f4q g4q | a4q g4q f4q a4q | g4q f4q e4q d4q | c4q e4q c4q e4q | f4q e4q d4q c4q | bb3q c4q d4q e4q | f4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+
+[60] p.54 cut
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+F cpt.: f2q f3q e3q d3q | e3q c3q d3q e3q | f3q e3q d3q c3q | d3q c3q bb2q a2q | bb2q f3q bb3q a3q | g3q c3q c4q bb3q | a3q g3q f3q d3q | e3q c3q d3q e3q | f3q e3q d3q c3q | d3q e3q f3q d3q | e3q c3q d3q e3q | f3b
+
+[61] p.55 cut
+@1.1 Consonant Ligatures
+! The tie at the end leads nowhere in print either.
+G -: rh c5h~ | c5h a4h~ | a4h d5h~ | d5h b4h~ | b4h e5h
+G -: c4w | f4w | d4w | g4w | e4w
+
+[62] p.55 cut
+@1.1 Dissonant Ligatures
+G -: rh e5h~ | e5h d5h~ | d5h c5h~ | c5h b4h | c5w
+G -: c4w | f4w | e4w | d4w | c4w
+
+[63] p.56 cut
+G -: rh g4h~ | g4h f4h~ | f4h e4h~ | e4h d4h
+G -: e4w | d4w | c4w | b3w
+
+[64] p.56 cut
+G -: rh g4h | f4w | e4w | d4w
+G -: e4w | d4w | c4w | b3w
+
+[65] p.57 cut
+@1.1 bad
+@1.4 bad
+G -: rh e4h~ | e4h d4h~ | d4h c4h || rh e5h~ | e5h d5h~ | d5h c5h
+G -: e4w | d4w | c4w || e4w | d4w | c4w
+
+[66] p.57 cut
+G -: rh e4h | d4w | c4w || rh e5h | d5w | c5w
+G -: e4w | d4w | c4w || e4w | d4w | c4w
+
+[67] p.57 cut
+@1.1 good
+@1.3 good
+G -: rh e4h~ | e4h d4h || rh e5h~ | e5h d5h
+G -: c4w | d4w || c4w | d4w
+
+[68] p.58 cut
+G -: rh e4h | d4w || rh e5h | d5w
+G -: c4w | d4w || c4w | d4w
+
+[69] p.58 cut
+G -: c4w | d4w || g4w | a4w || c5w | d5w
+G -: rh c4h~ | c4h b3h || rh e4h~ | e4h d4h || rh c4h~ | c4h b3h
+
+[70] p.59 cut
+G8 -: g3w | a3w
+F -: rh b2h~ | b2h a2h
+
+[71] p.59 cut
+G -: rh b3h~ | b3h a3h
+G -: g3w | a3w
+
+[72] p.59 cut
+G -: rh g4h~ | g4h f4h~ | f4h e4h || rh e4h~ | e4h f4h~ | f4h g4h
+G -: e4w | d4w | c4w || c4w | d4w | e4w
+
+[73] p.60 cut
+G cpt.: rh a4h~ | a4h d5h~ | d5h c5h~ | c5h bb4h~ | bb4h g4h | a4h c5h~ | c5h f5h~ | f5h e5h~ | e5h d5h~ | d5h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+
+[74] p.61 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 cpt.: rh d3h~ | d3h d4h~ | d4h c4h~ | c4h b3h~ | b3h e4h~ | e4h d4h~ | d4h f4h~ | f4h e4h~ | e4h d4h~ | d4h c#4h | d4b
+
+[75] p.61 cut
+G cpt.: rh e5h~ | e5h c5h~ | c5h b4h | c5h e4h~ | e4h f4h~ | f4h c5h~ | c5h b4h~ | b4h e5h~ | e5h d5h | e5b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+
+[76] p.61 cut
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 cpt.: rh e3h~ | e3h a3h~ | a3h g3h~ | g3h f3h~ | f3h d3h~ | d3h d4h~ | d4h c4h~ | c4h e4h~ | e4h d4h | e4b
+
+[77] p.61 cut
+G cpt.: rh f4h~ | f4h e4h~ | e4h c4h~ | c4h f4h~ | f4h a4h~ | a4h g4h~ | g4h f4h~ | f4h e4h~ | e4h a4h~ | a4h f4h~ | f4h e4h | f4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+
+[78] p.62 cut
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+F cpt.: rh f3h~ | f3h e3h~ | e3h d3h~ | d3h bb2h~ | bb2h g2h~ | g2h g3h~ | g3h f3h~ | f3h e3h~ | e3h d3h~ | d3h f3h~ | f3h e3h | f3b
+
+[79] p.62 cut
+@1.1 Original Form
+@1.4 idem
+@1.7 Original Form
+@1.9 idem
+G -: rh c5h~ | c5h b4h | c5w || rh c5h~ | c5q b4e a4e b4h | c5w || rh d5h~ | d5h c5h || rh d5h~ | d5q g4q c5h
+G -: c4w | d4w | c4w || c4w | d4w | c4w || f4w | e4w || f4w | e4w
+
+[80] p.63 free
+G -: rh d5h~ | d5q c5q c5h
+
+[81] p.63 cut
+@1.1 good
+@1.2 good
+@1.4 bad
+G -: g4q a4e b4e c5h || c5q b4q a4q b4e c5e | d5w || c5e b4e a4q g4e a4e b4q
+
+[82] p.64 cut
+G cpt.: rh a4h~ | a4q d4q e4q f4q | g4q f4q e4q g4q | f4q d4q d5h~ | d5q c5q bb4q g4q | a4q b4q c5h~ | c5h f5h~ | f5q e5e d5e e5h~ | e5q a4q d5h~ | d5h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+
+[83] p.64 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 cpt.: rh d4h~ | d4h a3q b3q | c4q g3q c4h~ | c4q b3e a3e b3q a3q | g3q a3q b3q c4q | d4q a3q d4h~ | d4q e4q f4h~ | f4q e4e d4e e4h~ | e4q a3q d4h~ | d4h c#4h | d4b
+
+[84] p.65 cut
+@1.1 c.f. with the upper counterpoint
+@2.11 c.f. with the lower counterpoint
+G cpt.: rh e5h~ | e5q d5q c5q b4q | a4q g4q f4q d4q | e4q g4q c5h~ | c5q b4q a4q g4q | f4h c5h~ | c5q b4e a4e b4q a4q | g4q e4q e5h~ | e5h d5h | e5b || sw | sw | sw | sw | sw | sw | sw | sw | sw | sb
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b || e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 cpt.: sw | sw | sw | sw | sw | sw | sw | sw | sw | sb || rh e3h | a3q b3q c4h~ | c4q b3e a3e b3q g3q | a3h e3h | f3q d3q f3h~ | f3q g3q a3q b3q | c4q b3q c4h~ | c4q d4q e4h~ | e4h d4h | e4b
+
+[85] p.65 cut
+@1.1 c.f. with the upper counterpoint
+@2.13 c.f. with the lower counterpoint
+G cpt.: rh f4h~ | f4h e4q d4q | c4q a3q c4h~ | c4q a3q d4h~ | d4q c4q bb3q a3q | g3h c4q bb3q | a3h a4h~ | a4h g4h | a4q g4q f4q e4q | d4q c4q f4h~ | f4h e4h | f4b || sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sb
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b || f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+F cpt.: sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sb || rh f3h~ | f3q e3e d3e c3q bb2q | a2q g2q f2h~ | f2q a2q bb2h~ | bb2q c3q d3h~ | d3h c3q bb2q | a2h f3h | e3h f3h~ | f3q e3q d3h~ | d3q e3q f3h~ | f3h e3h | f3b
+
+[86] p.66 cut
+@1.1 c.f. with the upper counterpoint
+@2.15 c.f. with the lower counterpoint
+G cpt.: rh g4h~ | g4q f4q e4q d4e c4e | d4h g4q a4q | b4q c5q d5q b4q | e5q d5q c5h~ | c5q b4q a4q g4q | a4q b4e c5e d5q c5q | b4q g4q b4h~ | b4q a4q g4h~ | g4q f4q e4q g4q | f#4q g4q a4h~ | a4q g4q g4h~ | g4h f#4h | g4b || sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sb
+G c.f.: g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b || g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b
+G8 cpt.: sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sb || rh g3h | e3h a3h~ | a3h g3q f3q | e3q c3q e3h~ | e3h a3h~ | a3q b3q c4h~ | c4h b3q a3q | b3h e4q d4q | c4q b3q a3h~ | a3q b3q c4h~ | c4h b3q a3q | g3q d3q g3h~ | g3h f#3h | g3b
+
+[87] p.66 cut
+@1.1 c.f. with the upper counterpoint
+@2.13 c.f. with the lower counterpoint
+G cpt.: rh a4h~ | a4h g4q a4q | b4q g4q b4h~ | b4h a4q b4q | c5q g4q c5h~ | c5q b4e a4e b4q c5q | d5q a4q d5h~ | d5q c5q c5h~ | c5q b4e a4e b4h~ | b4q e4q a4h~ | a4h g#4h | a4b || sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sb
+G c.f.: a3w | c4w | b3w | d4w | c4w | e4w | f4w | e4w | d4w | c4w | b3w | a3b || a3w | c4w | b3w | d4w | c4w | e4w | f4w | e4w | d4w | c4w | b3w | a3b
+G8 cpt.: sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sw | sb || rh a3h~ | a3q g3q e3q f3q | g3q d3q g3h~ | g3q a3q b3h~ | b3h a3h~ | a3q b3q c4q b3q | a3h d4h~ | d4q g3q c4h~ | c4q b3e a3e b3h~ | b3q e3q a3h~ | a3h g#3h | a3b
+
+[88] p.66 cut
+@1.1 c.f. with the upper counterpoint
+@1.5 N.B.
+@2.10 c.f. with the lower counterpoint
+G cpt.: rh c5h~ | c5h b4h | a4q b4q c5q d5q | e5h d5q c5q | b4q a4q g4h | a4h d5h~ | d5q g4q c5h~ | c5h b4h | c5b || sw | sw | sw | sw | sw | sw | sw | sw | sb
+G c.f.: c4w | d4w | f4w | e4w | g4w | f4w | e4w | d4w | c4b || c4w | d4w | f4w | e4w | g4w | f4w | e4w | d4w | c4b
+G8 cpt.: sw | sw | sw | sw | sw | sw | sw | sw | sb || rh c4h~ | c4h b3h | a3h d4h~ | d4q c4e b3e c4h~ | c4q d4q e4h~ | e4q a3q d4h~ | d4q c4q c4h~ | c4h b3h | c4b
+
+[89] p.67 free
+@1.1 N.B.
+@1.2 better
+G -: b4q a4q g4h || b4h a4q g4q || b4q a4q g4q b4q || b4q a4q g4h~ | g4h || b4q a4q g4h~ | g4q f4q e4h
+
+[90] p.72 free
+G -: g4w
+G -: e4w
+G -: c4w
+
+[91] p.72 cut
+G -: g4w | f4w | e4w | d4w | d4w | c4b
+G8 -: e4w | d4w | c4w | a3w | b3w | c4b
+F -: c3w | d3w | e3w | f3w | g3w | c3b
+
+[92] p.73 cut
+G -: g4w | f4w | e4w | d4w | d4w | c4b
+G8 -: e4w | a3w | g3w | a3w | b3w | c4b
+F -: c3w | d3w | e3w | f3w | g3w | c3b
+
+[93] p.74 free
+G -: c4w
+G -: g3w
+F -: e3w
+
+[94] p.74 free
+G -: g3w
+G -: e3w
+F -: c3w
+
+[95] p.74 free
+F -: e3w f3w
+
+[96] p.75 free
+G -: b3w c4w || b4w c5w
+G -: g3w e3w || g4w e4w
+F -: e3w c3w || e3w a3w
+
+[97] p.75 free
+G8 -: e4w d4w c4w a3w b3w c4b || e4w a3w g3w a3w b3w c4b
+
+[98] p.76 cut
+G -: e4w | f4w | e4w | d4w | d4w | c4b || g3w | b3w | c4w | d4w | d4w | c4b
+G8 -: g3w | b3w | c4w | a3w | b3w | c4b || e3w | f3w | g3w | a3w | b3w | c4b
+F -: c3w | d3w | e3w | f3w | g3w | c3b || c3w | d3w | e3w | f3w | g3w | c3b
+
+[99] p.76 free
+G -: e4w | f4w
+G8 -: g3w | b3w
+
+[100] p.77 free
+G -: d4w | c4b
+G8 -: b3w | c4b
+F -: g3w | c3b
+
+[101] p.78 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: f3w | a3w | c4w | a3w | b3w | d4w | c4w | e4w | d4w | c#4w | d4b
+F -: d3w | d3w | a3w | f3w | e3w | d3w | f3w | c3w | d3w | a3w | d3b
+
+[102] p.78 free
+G -: a4w | g4w | f4w | e4w | d4b
+G8 -: c4w | e4w | d4w | c#4w | d4b
+F -: f3w | c4w | d4w | a3w | d3b
+
+[103] p.79 free
+G -: a4w | g4w | f4w | e4w | d4b
+G8 -: c4w | e4w | d4w | c#4w | d4b
+F -: f3w | c4w | d3w | a3w | d3b
+
+[104] p.79 cut
+G -: f4w | a4w | c5w | b4w | b4w | d5w | c5w | e5w | d5w | c#5w | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: d3w | d3w | e3w | g3w | e3w | d3w | f3w | c3w | d3w | a3w | d3b
+
+[105] p.80 cut
+G -: f4w | a4w | g4w | f4w | e4w | f4w | e4w | g4w | d4w | c#4w | d4b
+G8 -: d4w | c4w | c4w | d4w | bb3w | a3w | c4w | bb3w | a3w | g3w | a3b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[106] p.81 cut
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: g3w | a3w | f3w | e3w | f3w | c4w | e4w | c4w | a3w | g#3b
+F -: e3w | f3w | d3w | a2w | f2w | f2w | c3w | c3w | d3w | e3b
+
+[107] p.81 free
+G -: f#4w | e4b
+G8 -: d#4w | e4b
+F -: b3w | e3b
+
+[108] p.82 cut
+G -: g4w | e4w | f4w | a4w | c5w | c5w | e5w | c5w | a4w | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: e3w | a3w | d3w | f3w | f3w | f3w | c4w | c4w | d4w | e4b
+
+[109] p.82 cut
+G -: g4w | e4w | f4w | e4w | e4w | e4w | g4w | g4w | d4w | e4b
+G8 -: b3w | c4w | a3w | a3w | c4w | c4w | b3w | b3w | a3w | b3b
+F c.f.: e3w | c3w | d3w | c3w | a2w | a3w | g3w | e3w | f3w | e3b
+
+[110] p.82 cut
+G c.f.: f4w | g4w | a4w | f4w | d4w | e4w | f4w | c5w | a4w | f4w | g4w | f4b
+G -: c4w | c4w | c4w | d4w | bb3w | b3w | a3w | a4w | f4w | d4w | e4w | f4b
+F -: f3w | e3w | f3w | d3w | g3w | g3w | f3w | a2w | d3w | d3w | c3w | f2b
+
+[111] p.83 cut
+G -: a4w | c5w | c5w | d5w | d5w | bb4w | a4w | g4w | f4w | f5w | e5w | f5b
+G c.f.: f4w | g4w | a4w | f4w | d4w | e4w | f4w | c5w | a4w | f4w | g4w | f4b
+G8 -: f4w | e4w | f4w | d4w | bb3w | g3w | f3w | e3w | f3w | d3w | c3w | f3b
+
+[112] p.83 cut
+G -: a4w | bb4w | c5w | a4w | bb4w | c5w | a4w | g4w | c5w | a4w | bb4w | a4b
+G -: f4w | d4w | c4w | c4w | f4w | g4w | c4w | e4w | e4w | f4w | e4w | f4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+
+[113] p.83 cut
+G c.f.: g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b
+G8 -: b3w | g3w | g3w | b3w | e4w | c4w | b3w | g3w | g3w | a3w | f#3w | g3w | f#3w | g3b
+F -: g3w | e3w | e3w | e3w | c3w | c3w | g3w | e3w | c3w | a2w | b2w | g2w | d3w | g2b
+
+[114] p.83 cut
+G -: b4w | g4w | g4w | b4w | g4w | a4w | b4w | b4w | c5w | e4w | f#4w | g4w | f#4w | g4b
+G c.f.: g3w | c4w | b3w | g3w | c4w | e4w | d4w | g4w | e4w | c4w | d4w | b3w | a3w | g3b
+F -: g3w | e3w | e3w | e3w | e3w | c3w | g3w | e3w | c3w | c3w | b2w | g2w | d3w | g2b
+
+[115] p.84 cut
+G c.f.: a4w | c5w | b4w | d5w | c5w | e5w | f5w | e5w | d5w | c5w | b4w | a4b
+G -: c4w | e4w | g4w | f4w | e4w | g4w | a4w | g4w | f4w | a4w | g#4w | a4b
+G8 -: a3w | a3w | e4w | d4w | a3w | g3w | f3w | c4w | d4w | a3w | e4w | a3b
+
+[116] p.84 cut
+G -: e4w | e4w | g4w | f4w | e4w | c5w | a4w | c5w | b4w | a4w | g#4w | a4b
+G c.f.: a3w | c4w | b3w | d4w | c4w | e4w | f4w | e4w | d4w | c4w | b3w | a3b
+F -: a2w | a2w | e3w | d3w | a3w | a3w | d3w | c3w | g3w | a3w | e3w | a2b
+
+[117] p.84 cut
+G -: c4w | e4w | d4w | f4w | e4w | c4w | c4w | c4w | d4w | a3w | g#3w | a3b
+G8 -: a3w | a3w | b3w | b3w | c4w | g3w | a3w | g3w | f3w | e3w | d3w | e3b
+F c.f.: a2w | c3w | b2w | d3w | c3w | e3w | f3w | e3w | d3w | c3w | b2w | a2b
+
+[118] p.84 cut
+G c.f.: c4w | e4w | f4w | g4w | e4w | a4w | g4w | e4w | f4w | e4w | d4w | c4b
+G8 -: g3w | c4w | a3w | g3w | c4w | c4w | e4w | c4w | b3w | c4w | b3w | c4b
+F -: c3w | c3w | d3w | e3w | c3w | f3w | e3w | a3w | d3w | c3w | g3w | c3b
+
+[119] p.85 cut
+G -: e4w | g4w | a4w | b4w | c5w | c5w | e5w | c5w | a4w | c5w | b4w | c5b
+G c.f.: c4w | e4w | f4w | g4w | e4w | a4w | g4w | e4w | f4w | e4w | d4w | c4b
+G8 -: c4w | c4w | a3w | g3w | a3w | f3w | c4w | c4w | d4w | c4w | g3w | c4b
+
+[120] p.86 cut
+G -: f4w | e4w
+G8 -: a3h f3h | g3w
+F -: d3w | c3w
+
+[121] p.86 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: rh f3h | a3h b3h | c4h a3h | b3h a3h | g3h b3h | d4h b3h | a3h c4h | e4h c4h | a3h d4h~ | d4h c#4h | d4b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a3w | d3b
+
+[122] p.87 cut
+G -: rh f4h | a4h b4h | c5h a4h | b4h g4h | b4h c5h | d5h f5h | c5h d5h | e5h c5h | a4h d5h~ | d5h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c4w | d4w | a3w | d3b
+
+[123] p.87 cut
+G -: a4w | a4w | c5w | b4w | b4w | d5w | c5w | e5w | a4w | g4w | f#4b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: rh d4h | d3h f3h | a3h e3h | g3h f3h | e3h g3h | d3h e3h | f3h a3h | c4h c3h | d3h d4h~ | d4h c#4h | d4b
+
+[124] p.88 cut
+G -: rh g4h | a4h g4h | f4h g4h | a4h b4h | c5h d5h | c5h d5h | e5h d5h | c5h b4h | a4h b4h | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: e3w | f3w | d3w | f3w | f3w | f4w | c4w | c4w | d4w | e4b
+
+[125] p.89 cut
+G -: e4w | e4w | f4w | e4w | f4w | e4w | g4w | g4w | a4w | g#4b
+G8 -: rh b3h | c4h b3h | a3h f3h | g3h e3h | a3h b3h | c4h a3h | b3h d4h | e4h d4h | c4h a3h | b3b
+F c.f.: e3w | c3w | d3w | c3w | a2w | a3w | g3w | e3w | f3w | e3b
+
+[126] p.89 cut
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: e3w | a3w | f3w | a3w | f3w | f4w | e4w | c4w | a3w | g#3b
+F -: rh e3h | f3h e3h | d3h e3h | f3h c3h | d3h e3h | f3h a3h | c4h g3h | a3h e3h~ | e3h d3h | e3b
+
+[127] p.89 cut
+G c.f.: f4w | g4w | a4w | f4w | d4w | e4w | f4w | c5w | a4w | f4w | g4w | f4b
+G -: rh f4h | e4h d4h | c4h a3h | d4h a3h | bb3h a3h | g3h c4h | a3h a4h | g4h e4h | c4h a3h | d4h f4h~ | f4h e4h | f4b
+F -: f3w | c3w | f3w | d3w | bb2w | c3w | d3w | e3w | f3w | d3w | c3w | f2b
+
+[128] p.89 cut
+G -: rh f5h | e5h d5h | c5h bb4h | a4h c5h | bb4h a4h | g4h c5h | a4h a5h | g5h e5h | c5h a4h | d5h f5h~ | f5h e5h | f5b
+G c.f.: f4w | g4w | a4w | f4w | d4w | e4w | f4w | c5w | a4w | f4w | g4w | f4b
+G8 -: f3w | c3w | f3w | f3w | g3w | c4w | d4w | e4w | f4w | d4w | c4w | f3b
+
+[129] p.90 cut
+G -: c4w | c4w | c4w | d4w | f4w | g4w | a4w | g4w | c4w | d4w | e4w | f4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+F -: rh f3h | e3h c3h | f3h e3h | d3h c3h | bb2h a2h | g2h c3h | f2h f3h | e3h c3h | f3h e3h | d3h bb2h | g2h c3h | f2b
+
+[130] p.92 cut
+G -: a4q d4q f4q g4q | a4q f4q a4q b4q | c5q b4q g4q a4q | b4q c5q d5q b4q | e5q d5q b4q c#5q | d5q f5q e5q d5q | c5q a4q c5q d5q | e5q d5q c5q b4q | a4q d4q a4q b4q | c#5q a4q b4q c#5q | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a3w | d3b
+
+[131] p.92 cut
+G -: d4q e4q f4q g4q | a4q a3q c4q d4q | e4q f4q g4q e4q | f4q a4q f4q e4q | d4q bb3q d4q e4q | f4q a4q g4q f4q | e4q c4q e4q f4q | g4q e4q f4q g4q | a4q a3q c4q d4q | e4q d4q b3q c#4q | d4b
+G8 -: a3w | a3w | c#4w | d4w | bb3w | a3w | c4w | bb3w | a3w | g3w | f#3b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[132] p.92 cut
+G -: a4w | a4w | c5w | b4w | b4w | d5w | c5w | e5w | d5w | c#5w | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: rq d3q f3q e3q | d3q e3q f3q g3q | a3q g3q e3q f3q | g3q d3q g3q f3q | e3q g3q f3q e3q | d3q d4q d3q e3q | f3q g3q a3q b3q | c4q e4q d4q c4q | d4q d3q f3q g3q | a3q g3q a3q a2q | d3b
+
+[133] p.92 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: f3q d3q f3q g3q | a3q f3q a3q b3q | c4q e3q g3q a3q | b3q d4q b3q a3q | g3q a3q b3q c#4q | d4q e4q f4q d4q | c4q a3q c4q d4q | e4q d4q c4q b3q | a3q d4q a3q b3q | c#4q a3q b3q c#4q | d4b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a3w | d3b
+
+[134] p.93 cut
+G -: d4q e4q f4q g4q | a4q g4q f4q a4q | g4q f4q e4q g4q | f4q a4q f4q e4q | d4q bb3q d4q e4q | f4q a4q g4q f4q | e4q c4q e4q f4q | g4q f4q d4q e4q | f4q e4q c4q d4q | e4q d4q b3q c#4q | d4b
+G8 -: a3h d4h | c4h a3h | b3h c#4h | d4h a3h | bb3h g3h | a3h b3h | c4h a3h | e4h b3h | d4h a3h | g3w | a3b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[135] p.94 cut
+@1.1 Without Ligatures
+G -: g4w | f4w | e4w | d4w | c4b
+G8 -: rh e4h | d4w | c4w | b3w | c4b
+F -: c3w | d3w | e3w | g3w | c3b
+
+[136] p.94 cut
+@1.1 With Ligatures
+G -: g4w | f4w | e4w | d4w | c4b
+G8 -: rh e4h~ | e4h d4h~ | d4h c4h~ | c4h b3h | c4b
+F -: c3w | d3w | e3w | g3w | c3b
+
+[137] p.95 cut
+G -: e4w | d4w | c4w | b3w | a3b
+G8 -: c4w | b3w | a3w | g3w | f3b
+F -: rh a3h~ | a3h g3h~ | g3h f3h~ | f3h e3h~ | e3h d3h sw
+
+[138] p.95 cut
+G -: e4w | d4w | c4w | b3w | a3b
+G8 -: c4w | b3w | a3w | g3w | f3b
+F -: a3w | g3w | f3w | e3w | d3b
+
+[139] p.96 free
+G -: rh d5h~ | d5h c5h
+G -: d4w | c4w
+
+[140] p.97 free
+G -: rh a4h~ | a4h g4h
+G -: d4w | c4w
+
+[141] p.98 cut
+G -: rh a4h~ | a4h d5h~ | d5h c5h~ | c5h b4h~ | b4h e5h~ | e5h d5h~ | d5h f5h~ | f5h e5h~ | e5h d5h~ | d5h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+F -: d3w | d3w | g3w | g3w | e3w | f3w | f3w | c3w | d3w | a3w | d3b
+
+[142] p.99 cut
+G -: rh d5h~ | d5h c5h~ | c5h b4h~ | b4h a4h~ | a4h g4h
+G -: b3w | e4w | d4w | c4w | b3w
+G8 -: g3w | g3w | g3w | g3w | g3w
+
+[143] p.99 cut
+G -: f4w | a4w | g4w | f4w | bb4w | a4w | c5w | bb4w | a4w | g4w | f#4b
+G -: rh a3h~ | a3h d4h~ | d4h c4h~ | c4h bb3h~ | bb3h d4h~ | d4h c4h~ | c4h f4h~ | f4h e4h~ | e4h d4h~ | d4h c#4h | d4b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[144] p.100 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: d3w | d4w | g3w | g3w | b3w | a3w | f3w | c4w | a3w | g3w | f#3b
+F -: rw | rh d3h~ | d3h c3h~ | c3h b2h~ | b2h e3h~ | e3h d3h~ | d3h f3h~ | f3h e3h~ | e3h d3h~ | d3h c#3h | d3b
+
+[145] p.100 cut
+G -: d4w | f4w | e4w
+G8 -: d3w | d4w | g3w
+F -: rh f3h~ | f3h d3h~ | d3h c3h
+
+[146] p.101 cut
+G -: rh e5h~ | e5h c5h~ | c5h b4h~ | b4h a4h~ | a4h c5h~ | c5h d5h~ | d5h c5h~ | c5h a4h~ | a4h b4h | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: e3w | a3w | g3w | a3w | f3w | f3w | e3w | c3w | d3w | e3b
+
+[147] p.101 cut
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: rh e4h~ | e4h c4h~ | c4h b3h~ | b3h a3h~ | a3h d4h~ | d4h c4h~ | c4h b3h~ | b3h a3h~ | a3h b3h | g#3b
+F -: e3w | a3w | g3w | a3w | f3w | f3w | e3w | c3w | d3w | e3b
+
+[148] p.101 cut
+G -: g4w | g4w | g4w | e4w | c5w | d5w | e5w | c5w | a4w | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+F -: rh e3h~ | e3h c3h~ | c3h b2h~ | b2h a2h~ | a2h f3h~ | f3h d3h~ | d3h c3h~ | c3h e3h~ | e3h d3h | e3b
+
+[149] p.101 cut
+G -: rh f4h~ | f4h e4h~ | e4h d4h~ | d4h f4h~ | f4h g4h~ | g4h a4h~ | a4h f4h~ | f4h e4h~ | e4h d4h~ | d4h f4h~ | f4h e4h | f4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+F -: f3w | c3w | f3w | d3w | bb2w | c3w | d3w | a3w | f3w | d3w | c3w | f2b
+
+[150] p.102 cut
+G -: a4w | b4w | c5w | a4w | f4w | g4w | a4w | g4w | c5w | a4w | bb4w | a4b
+G -: rh f4h~ | f4h e4h~ | e4h c4h~ | c4h a3h~ | a3h d4h~ | d4h c4h~ | c4h f4h~ | f4h e4h~ | e4h c4h~ | c4h f4h~ | f4h e4h | f4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+
+[151] p.102 cut
+G c.f.: f4w | g4w | a4w | f4w | d4w | e4w | f4w | c5w | a4w | f4w | g4w | f4b
+G -: f3w | c4w | f4w | d4w | bb3w | g3w | d4w | e4w | f4w | d4w | bb3w | a3b
+F -: rh f3h~ | f3h e3h~ | e3h d3h~ | d3h bb2h~ | bb2h g2h | rh c3h~ | c3h bb2h~ | bb2h a2h~ | a2h d3h~ | d3h f3h~ | f3h e3h | f3b
+
+[152] p.103 cut
+G -: f4w | g4w
+G -: f3w | c4w
+F -: rh f3h~ | f3h e3h
+
+[153] p.103 cut
+G -: f4w | g4w
+G -: rw | c4w
+F -: rh f3h~ | f3h e3h
+
+[154] p.104 cut
+G -: rh a4h~ | a4q f4q a4q b4q | c5q g4q c5h~ | c5q b4e a4e b4h~ | b4q g4q b4q c#5q | d5q f5q e5q d5q | c5q f4q f5h~ | f5q e5e d5e e5h~ | e5q a4q d5h~ | d5h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: d3w | d4w | c4w | g3w | e3w | d3w | f3w | c4w | d4w | a3w | d3b
+
+[155] p.104 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: rh a3h~ | a3q f3e g3e a3q b3q | c4q g3q c4h~ | c4h b3h~ | b3q g3e a3e b3q c#4q | d4q a3q d4h~ | d4q c4q f4h~ | f4q e4e d4e e4h~ | e4q a3q d4h~ | d4h c#4h | d4b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a3w | d3b
+
+[156] p.105 cut
+G -: a4w | a4w | c5w | b4w | b4w | d5w | c5w | c5w | a4w | g4w | f#4b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+F -: rh d3h~ | d3q e3q f3q g3q | a3q e3q a3h~ | a3h g3q f3q | e3q g3q f3q e3q | d3q e3q f3h~ | f3q c3q f3h~ | f3h e3h~ | e3q a2q d3h~ | d3h c#3h | d3b
+
+[157] p.105 cut
+G -: rh e5h~ | e5q d5q c5q b4q | a4h g4q f4q | e4h a4h~ | a4q b4q c5h~ | c5h f5h~ | f5q e5e d5e e5q d5q | c5q g4q c5h~ | c5h b4q a4q | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: e3w | a3w | f3w | a3w | f3w | f3w | c4w | c4w | d4w | e4b
+
+[158] p.105 cut
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: rh g#3h | a3h. g3q | f3q d3e e3e f3q g3q | a3q f3e g3e a3q b3q | c4h. b3q | a3q b3q c4q d4q | e4h e3q f3q | g3h c4h~ | c4h b3q a3q | g#3b
+F -: e3w | f3w | d3w | f3w | f3w | f3w | c3w | c3w | d3w | e3b
+
+[159] p.105 cut
+G -: g#4w | a4w | f4w | e4w | c5w | c5w | e5w | c5w | a4w | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+F -: rh e3h | f3h. e3q | d3q e3q f3q g3q | a3q e3q a3h~ | a3q g3q f3h~ | f3q g3q a3q b3q | c4h c3h~ | c3q d3q e3h~ | e3h d3h | e3b
+
+[160] p.110 cut
+G -: f4w | a4w | c5w | b4w | b4w | d5w | c5w | e5w | d5w | c#5w | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: a3w | f3w | g3w | g3w | g3w | a3w | a3w | c4w | a3w | a3w | a3b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a2w | d3b
+
+[161] p.111 free
+G8 -: c3+g3+c4+e4w
+
+[162] p.112 free
+G8 -: c3+e3+g3+c4w
+
+[163] p.113 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G -: a3w | a3w | c4w | b3w | b3w | d4w | c4w | e4w | d4w | c#4w | d4b
+G8 -: f3w | f3w | g3w | g3w | g3w | a3w | a3w | c4w | a3w | a3w | a3b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a2w | d3b
+
+[164] p.113 cut
+G -: f4w | d4w | c4w | d4w | d4w | f4w | e4w | e4w | d4w | c#4w | d4b
+G -: a3w | a3w | a3w | f3w | bb3w | a3w | c4w | c4w | a3w | a3w | a3b
+G8 c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+F -: d3w | d3w | a2w | bb2w | g2w | d3w | a2w | c3w | d3w | a2w | d3b
+
+[165] p.113 cut
+G -: a4w | a4w | c#5w | d5w | bb4w | a4w | a4w | b4w | d5w | c#5w | d5b
+G -: f4w | f4w | g4w | f4w | d4w | f4w | e4w | g4w | a4w | g4w | f#4b
+G8 -: d4w | d4w | g3w | a3w | bb3w | c4w | c4w | d4w | d3w | g3w | a3b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[166] p.114 cut
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G -: b3w | a3w | a3w | a3w | c4w | c4w | e4w | c4w | d4w | b3b
+G8 -: g#3w | a3w | f3w | e3w | e3w | f3w | c4w | c4w | a3w | g#3b
+F -: e3w | f3w | d3w | a2w | a2w | f2w | e2w | a2w | d3w | e3b
+
+[167] p.114 cut
+G -: g#4w | a4w | f4w | e4w | e4w | f4w | c5w | c5w | a4w | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: b3w | a3w | a3w | a3w | c4w | c4w | e4w | c4w | d4w | b3b
+F -: e3w | f3w | d3w | a2w | a2w | f3w | e3w | a3w | d3w | e3b
+
+[168] p.115 cut
+G -: b4w | a4w | a4w | c5w | c5w | c5w | e5w | e5w | d5w | b4b
+G -: g#4w | a4w | f4w | g4w | a4w | f4w | c5w | c5w | a4w | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: e3w | f3w | d3w | e3w | f3w | f3w | e3w | a3w | d3w | e3b
+
+[169] p.115 cut
+G -: a4w | g4w | f4w | a4w | bb4w | b4w | a4w | a4w | f4w | f4w | e4w | f4b
+G c.f.: f4w | g4w | a4w | f4w | d4w | e4w | f4w | c5w | a4w | f4w | g4w | f4b
+G -: c4w | c4w | c4w | d4w | f4w | g4w | f4w | e4w | d4w | a3w | c4w | a3b
+F -: f3w | e3w | f3w | d3w | bb2w | g2w | d3w | a2w | d3w | d3w | c3w | f2b
+
+[170] p.115 cut
+G c.f.: f4w | g4w | a4w | f4w | d4w | e4w | f4w | c5w | a4w | f4w | g4w | f4b
+G -: c4w | c4w | c4w | c4w | bb3w | b3w | a3w | a4w | f4w | f4w | e4w | f4b
+G8 -: a3w | g3w | f3w | a3w | f3w | g3w | f3w | e3w | f3w | a3w | c4w | a3b
+F -: f3w | e3w | f3w | f2w | bb2w | g2w | d3w | a2w | d3w | d3w | c3w | f2b
+
+[171] p.116 cut
+G -: a4w | g4w | f4w | f4w | f4w | g4w | f4w | e4w | f4w | f4w | e4w | f4b
+G -: c4w | c4w | c4w | d4w | d4w | bb3w | a3w | a3w | f3w | a3w | c4w | a3b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+F -: f3w | e3w | f3w | d3w | bb2w | g2w | d3w | a2w | d3w | d3w | c3w | f2b
+
+[172] p.116 cut
+G -: c5w | b4w | c5w | a4w | a4w | c5w | c5w | c5w | c5w | a4w | bb4w | a4b
+G -: a4w | g4w | e4w | f4w | f4w | g4w | a4w | g4w | f4w | f4w | e4w | f4b
+G -: f4w | d4w | c4w | c4w | d4w | c4w | c4w | e4w | c4w | d4w | bb3w | c4b
+G8 c.f.: f3w | g3w | a3w | f3w | d3w | e3w | f3w | c4w | a3w | f3w | g3w | f3b
+
+[173] p.117 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G -: a3w | d4w | g3w | g3w | b3w | d4w | c4w | e4w | d4w | c#4w | d4b
+G8 -: rh f3h | a3h b3h | c4h g3h | b3h a3h | g3h e3h | a3h f3h | e3h f3h | e3h c4h | a3h f3h | a3w | a3b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | a2w | c3w | d3w | a2w | d3b
+
+[174] p.117 cut
+G -: rh f4h | a4h b4h | c5h g4h | b4h d5h | e5h b4h | d5h f5h | e5h c5h | e5h c5h | a4h d5h | c#5w | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: a3w | f3w | g3w | g3w | g3w | a3w | c4w | c4w | f3w | a3w | a3b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | a2w | c3w | d3w | a2w | d3b
+
+[175] p.118 cut
+G -: d5w | d5w | c5w | d5w | e5w | f5w | f5w | e5w | d5w | c#5w | d5b
+G -: a4w | a4w | a4w | b4w | b4w | d5w | c5w | c5w | a4w | a4w | a4b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: rh d4h | d3h f3h | a3h c4h | g3h f3h | e3h g3h | d3h e3h | f3h a3h | c4h c3h | d3h f3h | a3h a2h | d3b
+
+[176] p.118 cut
+G -: f4w | a4w | c5w | d5w | bb4w | a4w | a4w | b4w | d5w | c#5w | d5b
+G -: rh d4h | c4h d4h | e4h g4h | f4h e4h | d4h e4h | f4h a4h | e4h f4h | g4h d4h | f4h a4h | g4h e4h | f#4b
+G8 -: a3w | a3w | g3w | a3w | bb3w | c4w | c4w | d4w | a3w | e4w | a3b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[177] p.120 cut
+@3.8 B.
+@4.4 A.
+G -: d4q e4q f4q g4q | a4q f4q a4q b4q | c5q e5q d5q c5q | b4q g4q b4q d5q | e5q d5q b4q c#5q | d5q f5q e5q d5q | c5q a4q c5q d5q | e5q d5q c5q b4q | a4q b4q c5q d5q | c#5q a4q b4q c#5q | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: a3w | f3w | g3w | b3w | g3w | a3w | a3w | c4w | f3w | a3w | a3b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a2w | d3b
+
+[178] p.121 free
+G -: b4q g4q b4q d5q
+G -: d4w
+G8 -: g3w
+F -: g3w
+
+[179] p.122 free
+G -: e5q d5q c5q b4q | a4q b4q c5q d5q
+G -: g4w | f4w
+G8 -: c4h e3h | f3w
+F -: c3w | d3w
+
+[180] p.122 cut
+G -: f4w | a4w | g4w | a4w | g4w | a4w | c5w | b4w | d5w | c#5w | d5b
+G -: d4q f4q e4q d4q | c4q a3q c4q d4q | e4q f4q g4q e4q | f4q g4q a4q f4q | d4q bb3q d4q e4q | f4q a4q g4q f4q | e4q c4q e4q f4q | g4q f4q d4q e4q | f4q d4q e4q f4q | g4q f4q e4q g4q | f#4b
+G8 -: a3w | a3w | c4w | f3w | bb3w | c4w | c4w | d4w | a3w | g3w | a3b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[181] p.123 cut
+@1.2 A.
+! The scan is damaged in the last two bars of the tenor; both notes checked in the printed book.
+G -: a4w | d5w | g4w | b4w | b4w | d5w | c5w | e5w | d5w | c#5w | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: d3q e3q f3q g3q | a3q f3q a3q b3q | c4q e4q d4q c4q | b3q g3q b3q d4q | e4q e3q f3q g3q | a3q d4q c4q bb3q | a3q f3q a3q b3q | c4q g3q c4q bb3q | a3q d3q f3q g3q | a3w | a3b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a2w | d3b
+
+[182] p.123 cut
+@3.9 A.
+G -: a4w | a4w | c5w | b4w | b4w | d5w | c5w | e5w | d5w | c#5w | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: f3w | f3w | g3w | b3w | e4w | a3w | a3w | e3w | a3w | a3w | a3b
+F -: d3q e3q f3q e3q | d3q f3q e3q d3q | c3q d3q e3q f3q | g3q g2q g3q f3q | e3q g3q f3q e3q | d3q f3q d3q e3q | f3q g3q a3q f3q | c4q c3q e3q c3q | d3q e3q f3q g3q | a3q g3q a3q a2q | d3b
+
+[183] p.124 cut
+G -: b4q e4q b4q c5q | a4q c5q a4q g4q | f4q d4q e4q f4q | g4q e4q f4q g4q | a4q f4q a4q b4q | c5q a4q c5q d5q | e5q b4q e5q d5q | c5q e5q c5q b4q | a4q d5q a4q b4q | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: g#3w | a3w | a3w | g3w | c4w | a3w | b3w | c4w | d4w | b3b
+F -: e3w | f3w | d3w | e3w | f3w | f3w | e3w | a3w | d3w | e3b
+
+[184] p.124 cut
+G c.f.: e5w | c5w | d5w | c5w | a4w | a5w | g5w | e5w | f5w | e5b
+G -: g#4q b4q e4q g#4q | a4q c5q a4q g4q | f4q d4q e4q f4q | g4q f4q e4q d4q | c4q c5q a4q g4q | f4q g4q a4q b4q | c5q d5q e5q b4q | c5q a4q b4q c5q | a4q d5q a4q b4q | g#4b
+G -: b3w | a3w | a3w | g3w | a3w | c4w | e4w | c4w | d4w | b3b
+G8 -: e3w | f3w | d3w | e3w | f3w | f3w | e3w | a3w | d3w | e3b
+
+[185] p.125 cut
+G -: b4w | a4w | a4w | c5w | c5w | c5w | e5w | a4w | a4w | g#4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: g#3q b3q e3q g#3q | a3q c4q a3q g3q | f3q a3q g3q f3q | g3q e3q e4q d4q | c4q b3q a3q g3q | f3q g3q a3q b3q | c4q d4q e4q d4q | c4q a3q c4q b3q | a3q d3q d4q c4q | b3b
+F -: e3w | f3w | d3w | e3w | f3w | f3w | c3w | c3w | d3w | e3b
+
+[186] p.125 cut
+@1.8 B.
+@2.2 A.
+G -: b4w | e5w | f5w | e5w | f5w | f5w | e5w | e5w | a4w | g#4b
+G -: g#4w | a4w | a4w | c5w | c5w | c5w | c5w | c5w | d5w | b4b
+G c.f.: e4w | c4w | d4w | c4w | a3w | a4w | g4w | e4w | f4w | e4b
+G8 -: e4q d4q c4q b3q | a3q g3q f3q e3q | d3q e3q f3q d3q | a3q c4q a3q g3q | f3q g3q a3q g3q | f3q g3q a3q b3q | c4q e3q f3q g3q | a3q g3q f3q e3q | d3q f3q e3q d3q | e3b
+
+[187] p.127 cut
+@1.3 Without Ligatures
+G -: rh e5h~ | e5h d5h || rh e5h | d5w
+G -: g4w | f4w || g4w | f4w
+G8 -: c4w | a3w || c4w | a3w
+F -: c3w | d3w || c3w | d3w
+
+[188] p.128 cut
+@1.3 Without Ligatures
+G -: rh c5h~ | c5h b4h || rh c5h | b4w
+G -: g4w | g4w || g4w | g4w
+G8 -: e4w | d4w || e4w | d4w
+F -: c3w | g3w || c3w | g3w
+
+[189] p.128 cut
+@1.3 Without Ligatures
+G -: rh c5h~ | c5h b4h || rh c5h | b4w
+G -: g4w | f4w || g4w | f4w
+G8 -: e4w | d4w || e4w | d4w
+F -: c3w | d3w || c3w | d3w
+
+[190] p.129 cut
+@1.2 x
+@3.2 x
+G -: rh c5h~ | c5h b4h
+G -: g4w | f4w
+G8 -: e4w | a3w
+F -: c3w | d3w
+
+[191] p.129 cut
+G -: rh c5h~ | c5h b4h | c5w
+G -: g4w | f4w | e4w
+G8 -: e4w | a3h d4h | g3w
+F -: c3w | d3w | c3w
+
+[192] p.130 cut
+G -: rh c5h~ | c5h b4h
+G -: g4w | f4w
+G8 -: e4w | d4w
+F -: c3w | d3w
+
+[193] p.130 cut
+G -: rh a4h~ | a4h d5h~ | d5h c5h~ | c5h b4h~ | b4h d5h~ | d5h a4h~ | a4h f5h~ | f5h e5h~ | e5h d5h~ | d5h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: a3w | a3w | a3w | d3w | d4w | d4w | c4w | c4w | a3w | a3w | a3b
+F -: d3w | d3w | a2w | b2w | g2w | d3w | f3w | c3w | d3w | a2w | d3b
+
+[194] p.131 free
+G -: d4w | g4w
+G8 -: d3w | d4w
+
+[195] p.131 cut
+G -: a4w | a4w | g4w | d5w | d5w | f5w | c5w | bb4w | a4w | g4w | f#4b
+G -: f4w | d4w | e4w | f4w | bb4w | a4w | e4h c4h | g4w | c4h d4h | e4w | a3b
+G8 -: rh a3h~ | a3h d4h~ | d4h c4h~ | c4h bb3h~ | bb3h d4h~ | d4h c4h~ | c4h f4h~ | f4h e4h~ | e4h d4h~ | d4h c#4h | d4b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[196] p.132 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G -: rh a3h~ | a3h d4h~ | d4h c4h~ | c4h b3h~ | b3h d4h~ | d4h a3h~ | a3h f4h~ | f4h e4h~ | e4h d4h~ | d4h c#4h | d4b
+G8 -: f3w | a3w | a3w | d3w | d4w | d4w | c4w | c4w | a3w | a3w | a3b
+F -: d3w | d3w | a2w | b2w | g2w | d3w | f3w | c3w | d3w | a2w | d3b
+
+[197] p.132 cut
+G -: a4w | a4w | c5h b4h | d5w | b4h c5h | a4w | d5w | c5w | a4w | a4w | a4b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: d3w | d3w | e3w | a3w | g3w | a3w | f3w | c3w | f3w | a3w | f#3b
+F -: rh d3h~ | d3h a3h~ | a3h g3h~ | g3h f3h~ | f3h e3h~ | e3h d3h~ | d3h f3h~ | f3h e3h~ | e3h d3h~ | d3h c#3h | d3b
+
+[198] p.133 free
+G -: b4h c5h
+G -: g4w
+G8 -: d4h e4h
+F -: f3h e3h
+
+[199] p.134 free
+@1.3 better
+G -: sh | a4w || sh | a4w
+G -: sh | f4w || sh | f4w
+G8 -: sh | a3w || sh | c4h d4h
+F -: e3h~ | e3h d3h || e3h~ | e3h d3h
+
+[200] p.135 cut
+G -: rh a4h~ | a4q f4q a4q b4q | c5q g4q c5h~ | c5h b4h~ | b4h c#5h | d5q a4q d5h~ | d5q c5q f5h~ | f5h e5h~ | e5q a4q d5h~ | d5h c#5h | d5b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: a3w | f3w | g3w | g3w | g3w | a3w | a3w | c4w | a3w | a3w | a3b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a2w | d3b
+
+[201] p.135 cut
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: rh a3h~ | a3q f3q a3q b3q | c4q g3q c4h~ | c4h b3h~ | b3q g3q b3q c#4q | d4q d3q d4h~ | d4q c4q f4h~ | f4h e4h~ | e4q a3q d4h~ | d4h c#4h | d4b
+G8 -: a3w | f3w | g3w | g3w | g3w | a3w | a3w | c4w | a3w | a3w | a3b
+F -: d3w | d3w | c3w | g3w | e3w | d3w | f3w | c3w | d3w | a2w | d3b
+
+[202] p.136 cut
+G -: d5w | d5w | e5w | a4w | bb4w | a4w | a4w | bb4w | a4w | g4w | f#4b
+G -: f4w | a4w | g4w | f4w | g4w | c4w | c4w | g4w | c4h d4h | e4w | a3b
+G8 -: rh a3h~ | a3h d4h~ | d4h c#4h | d4q e4q f4h~ | f4h e4h | f4h f3h~ | f3h f4h~ | f4q e4e d4e e4h~ | e4h d4h~ | d4h c#4h | d4b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[203] p.136 cut
+G -: a4w | a4w | a4w | b4w~ | b4h c#5h | d5w | c5w | c5w | a4w | a4w | a4b
+G c.f.: d4w | f4w | e4w | d4w | g4w | f4w | a4w | g4w | f4w | e4w | d4b
+G8 -: d3w | d4w | c4w | b3w | g3w | a3w | f4w | e4w | c#4h d4h | a3w | a3b
+F -: rh d3h~ | d3q e3q f3q g3q | a3q a2q a3h~ | a3h g3h~ | g3q f3q e3h | d3q e3q f3h~ | f3q g3q a3q b3q | c4q c3q e3h~ | e3h d3h~ | d3h c#3h | d3b
+
+[204] p.137 cut
+G -: a4h d5h | c5h a4h | b4h c5h | d5h d4h | bb4h g4h | a4h f4h | c5h a4h | bb4h g4h | a4h f4h | g4h e4h | f#4b
+G -: d4q e4q f4q g4q | a4q g4q f4q a4q | g4q f4q e4q g4q | f4q d4q f4q e4q | d4q c4q bb3q d4q | f4q g4q a4q f4q | e4q d4q c4q a3q | d4q c4q bb3q g3q | c4q bb3*q a3q d4q | e4q e3q f3q g3q | a3b
+G8 -: rh a3h~ | a3h d4h~ | d4h c4h~ | c4h bb3h~ | bb3h d4h~ | d4h c4h~ | c4h f4h~ | f4h e4h~ | e4h d4h~ | d4h c#4h | d4b
+F c.f.: d3w | f3w | e3w | d3w | g3w | f3w | a3w | g3w | f3w | e3w | d3b
+
+[note 20] p.20 free
+@1.1 arithmetic division
+@1.2 harmonic division
+G -: c4+f4+c5w || c4+g4+c5w
+
+[note 31] p.31 free
+@1.1 hard hexachord
+@1.2 soft hexachord
+@1.3 natural hexachord
+G -: g4w a4w b4w c5w d5w e5w || f4w g4w a4w bb4w c5w d5w || c4w d4w e4w f4w g4w a4w
+
+[note 35] p.35 free
+@1.1 stepwise
+@1.3 between two voices
+G -: f4w g4w a4w b4w || f4w g4w b4w || f4+a4w g4+b4w
+
+[note 50] p.50 free
+G -: g4q f4q e4q d4q
++ : b3w
+
+[note 54] p.54 free
+@1.1 correction for bar 9 of Fig. 58
+G8 -: a3q b3q c4q d4q
+
+[note 88a] p.88 free
+@1.4 instead of
+G -: f4w | e4w | d4b || f4w | e4w | d4b
++ : a3h d4h | e4h c#4h | d4b || a3h d4h~ | d4h c#4h | d4b
+F -: d3w | a3w | d3b || d3w | a3w | d3b
+
+[note 88b] p.88 free
+@1.4 instead of
+G -: a4h d5h | e5h c#5h | d5b || a4h d5h~ | d5h c#5h | d5b
++ : f4w | e4w | d4b || f4w | e4w | d4b
+G8 -: d4w | a3w | d3b || d4w | a3w | d3b
+
+[note 130] p.130 free
+@1.3 is given preference over
+! The second example is cut off in the scan; taken from a photo of the printed book.
+G -: sh | c5+e5h d5h || sh | d5w
++ : g4h~ | g4h f4h || g4h~ | g4h f4h
++ : sh | a4w || sh | a4w
